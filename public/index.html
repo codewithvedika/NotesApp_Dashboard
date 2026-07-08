@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notes App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <header class="app-header">
+      <h1>📝 Notes App</h1>
+    </header>
+
+    <section class="note-form-section">
+      <form id="note-form">
+        <input type="hidden" id="note-id" />
+        <input
+          type="text"
+          id="note-title"
+          placeholder="Note title..."
+          required
+        />
+        <textarea
+          id="note-content"
+          rows="4"
+          placeholder="Write your note here..."
+          required
+        ></textarea>
+
+        <div class="form-actions">
+          <button type="submit" id="submit-btn">Add Note</button>
+          <button type="button" id="cancel-btn" class="hidden">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="notes-section">
+      <div id="status-message" class="status-message"></div>
+      <div id="notes-list" class="notes-list"></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
